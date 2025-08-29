@@ -1,0 +1,24 @@
+<p class="h4 mb-4">Employee Details</p>
+
+<div class="table-responsive">
+  <table class="table table-bordered table-hover table-striped">
+    <thead class="thead-dark">
+      <tr>
+        <th>Employee ID</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Phone Number</th>
+        <th>Address</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let employess of objUser">
+        <td>{{ employess.employeeId }}</td>
+        <td>{{ employess.fName }}</td>
+        <td>{{ employess.lName }}</td>
+        <td>{{ employess.phoneNum }}</td>
+        <td>{{ employess.address }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
